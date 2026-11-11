@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["25Y7BLZ3J2.burak.fatih.right.food"],
+        "components": [
+          {
+            "/": "/yuko/event/*",
+            "comment": "Yuko in-app event links (events plan §8). Nothing else on bgmobiledev.com opens the app."
+          }
+        ]
+      }
+    ]
+  }
+}

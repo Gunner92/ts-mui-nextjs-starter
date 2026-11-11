@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="apple-itunes-app" content="app-id=6478465891">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https://rightfood-a2dd5.web.app; connect-src https://rightfood-a2dd5.web.app; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#F6F5F1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121412" media="(prefers-color-scheme: dark)">
+<title>Yuko</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --paper: #F6F5F1;
+    --ink: #1B1F1C;
+    --muted: #4A524C;
+    --card: #FFFFFF;
+    --line: rgba(27, 31, 28, 0.10);
+    --green: #118646;
+    --on-green: #FFFFFF;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #121412;
+      --ink: #F2F4F2;
+      --muted: #B7BFB9;
+      --card: #1C201D;
+      --line: rgba(242, 244, 242, 0.12);
+      --green: #118646;
+      --on-green: #FFFFFF;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--paper);
+    color: var(--ink);
+    font: 100%/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right))
+             max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  main {
+    width: 100%;
+    max-width: 28rem;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    overflow: hidden;
+  }
+  .art { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--line); }
+  .art[hidden] { display: none; }
+  .body { padding: 20px 20px 24px; }
+  .app[hidden] { display: none; }
+  .app { margin: 0 0 6px; font-size: 0.875rem; font-weight: 600; letter-spacing: 0.02em; color: var(--green); }
+  @media (prefers-color-scheme: dark) { .app { color: #5BC98A; } }
+  h1 { margin: 0; font-size: 1.5rem; line-height: 1.25; overflow-wrap: anywhere; }
+  .short { margin: 8px 0 0; color: var(--muted); overflow-wrap: anywhere; }
+  .short:empty { display: none; }
+  .cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    margin-top: 20px;
+    padding: 12px 20px;
+    border-radius: 14px;
+    background: var(--green);
+    color: var(--on-green);
+    font-weight: 600;
+    font-size: 1.0625rem;
+    text-decoration: none;
+  }
+  .cta:active { opacity: 0.85; }
+  .cta:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="art" id="art" alt="" hidden>
+  <div class="body">
+    <p class="app" id="app" hidden>Yuko</p>
+    <h1 id="name">Yuko</h1>
+    <p class="short" id="short"></p>
+    <a class="cta" id="cta" href="https://apps.apple.com/app/id6478465891">App Store</a>
+  </div>
+</main>
+<script>
+(function () {
+  "use strict";
+  // Fallback page for https://bgmobiledev.com/yuko/event/<key> (events plan §8): a phone
+  // without the app, or with a build that predates the universal link, lands here. The page
+  // shows the event's name from the published feed and an App Store link. It never renders
+  // anything taken from the URL: the key only selects an entry of the feed.
+  var FEED_HOST = "https://rightfood-a2dd5.web.app";
+  var LANGUAGES = ["ar", "ca", "cs", "da", "de", "el", "en", "en-AU", "en-CA", "en-GB", "es", "es-MX",
+    "fi", "fr", "fr-CA", "he", "hi", "hr", "hu", "id", "it", "ja", "ko", "ms", "nb", "nl", "pl",
+    "pt-BR", "pt-PT", "ro", "ru", "sk", "sv", "th", "tr", "uk", "vi", "zh-Hans", "zh-Hant"];
+  var RTL = { ar: true, he: true };
+  var KEY_RE = /^[A-Za-z0-9_-]{1,64}$/;
+
+  function keyFromPath(path) {
+    var m = /^\/yuko\/event\/([^\/?#]*)/.exec(path || "");
+    if (!m) return null;
+    var key;
+    try { key = decodeURIComponent(m[1]); } catch (e) { return null; }
+    return KEY_RE.test(key) ? key : null;
+  }
+
+  function pickLanguage(tags) {
+    var byLower = {};
+    LANGUAGES.forEach(function (l) { byLower[l.toLowerCase()] = l; });
+    for (var i = 0; i < (tags || []).length; i++) {
+      var tag = String(tags[i] || "").replace(/_/g, "-");
+      var lower = tag.toLowerCase();
+      if (byLower[lower]) return byLower[lower];
+      var parts = lower.split("-");
+      var base = parts[0];
+      var rest = parts.slice(1);
+      var region = rest.filter(function (p) { return p.length === 2 || /^\d{3}$/.test(p); })[0] || "";
+      var script = rest.filter(function (p) { return p.length === 4; })[0] || "";
+      if (base === "zh") return (script === "hant" || /^(tw|hk|mo)$/.test(region)) ? "zh-Hant" : "zh-Hans";
+      if (base === "nb" || base === "no" || base === "nn") return "nb";
+      if (base === "pt") return region === "pt" ? "pt-PT" : "pt-BR";
+      if (base === "en") return /^(gb|ie)$/.test(region) ? "en-GB" : /^(au|nz)$/.test(region) ? "en-AU" : region === "ca" ? "en-CA" : "en";
+      if (base === "fr") return region === "ca" ? "fr-CA" : "fr";
+      if (base === "es") return (region === "" || region === "es") ? "es" : "es-MX";
+      if (byLower[base]) return byLower[base];
+    }
+    return "en";
+  }
+
+  function findEvent(feed, key) {
+    if (!feed || feed.schema !== 1 || !Array.isArray(feed.events)) return null;
+    for (var i = 0; i < feed.events.length; i++) {
+      var e = feed.events[i];
+      if (e && e.key === key && typeof e.name === "string" && e.name.trim()) return e;
+    }
+    return null;
+  }
+
+  function fetchFeed(lang) {
+    var ctrl = typeof AbortController === "function" ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 5000) : null;
+    return fetch(FEED_HOST + "/yuko/events/v1/" + lang + ".json", { signal: ctrl ? ctrl.signal : undefined, credentials: "omit" })
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .finally(function () { if (timer) clearTimeout(timer); });
+  }
+
+  function show(doc, key, event, lang) {
+    doc.documentElement.lang = lang;
+    doc.documentElement.dir = RTL[lang] ? "rtl" : "ltr";
+    doc.title = event.name + " · Yuko";
+    doc.getElementById("app").hidden = false;
+    doc.getElementById("name").textContent = event.name;
+    doc.getElementById("short").textContent = typeof event.short === "string" ? event.short : "";
+    var art = doc.getElementById("art");
+    art.onload = function () { art.hidden = false; };
+    art.onerror = function () { art.hidden = true; };
+    art.src = FEED_HOST + "/yuko/events/img/" + key + "_card.jpg";
+  }
+
+  function run(win) {
+    var key = keyFromPath(win.location.pathname);
+    if (!key || typeof win.fetch !== "function") return;
+    var lang = pickLanguage(win.navigator.languages || [win.navigator.language]);
+    var tryLang = function (l) {
+      return fetchFeed(l).then(function (feed) {
+        var e = findEvent(feed, key);
+        if (e) { show(win.document, key, e, l); return true; }
+        return false;
+      });
+    };
+    tryLang(lang)
+      .catch(function () { return false; })
+      .then(function (found) { if (!found && lang !== "en") return tryLang("en"); })
+      .catch(function () { /* the generic page stays: name "Yuko" + the App Store link */ });
+  }
+
+  if (typeof module !== "undefined" && module.exports) {
+    module.exports = { keyFromPath: keyFromPath, pickLanguage: pickLanguage, findEvent: findEvent, LANGUAGES: LANGUAGES };
+  } else {
+    run(window);
+  }
+})();
+</script>
+</body>
+</html>

@@ -4,3 +4,18 @@
 [build]
   publish = ".next"
   command = "npm run build"
+
+# Yuko in-app event links (events plan §8). Apple's CDN reads this file: it must answer 200,
+# as JSON, without a redirect. Its only path is /yuko/event/*; nothing else on the site opens the app.
+[[headers]]
+  for = "/.well-known/apple-app-site-association"
+  [headers.values]
+    Content-Type = "application/json"
+    Cache-Control = "public, max-age=3600"
+
+# Universal-link fallback for phones without the app or with an older build:
+# every /yuko/event/<key> is served by the one static page in public/yuko/event/index.html.
+[[redirects]]
+  from = "/yuko/event/*"
+  to = "/yuko/event/index.html"
+  status = 200
