@@ -19,3 +19,11 @@
   from = "/yuko/event/*"
   to = "/yuko/event/index.html"
   status = 200
+
+# The Yuko page moved from /rightfood (the app's first name) to /yukoscanner on 2026-11-27.
+# App Store listings and older links still point at the old path, so it stays as a permanent redirect.
+[[redirects]]
+  from = "/rightfood"
+  to = "/yukoscanner"
+  status = 301
+  force = true

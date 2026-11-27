@@ -28,7 +28,7 @@ sections:
     icon: /images/icons/rightfood.png
     category: Health & Wellness
     appStoreUrl: https://apps.apple.com/us/app/yuko-scan-for-food-safety/id6478465891?uo=4
-    pageUrl: /rightfood
+    pageUrl: /yukoscanner
   - type: AppCard
     title: Jet Lag Time Zone Shifter
     description: Beat jet lag with personalized sleep, light, melatonin and caffeine plans.

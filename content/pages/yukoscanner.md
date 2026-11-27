@@ -78,7 +78,7 @@ sections:
     Your health deserves clarity. Get it in seconds.
 
 
-    Contact: support@yukoscan.com
+    Contact: edaburakguner@gmail.com
 
 
     **SUBSCRIPTION INFORMATION**
