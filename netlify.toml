@@ -27,3 +27,23 @@
   to = "/yukoscanner"
   status = 301
   force = true
+
+# 2026-12-22: the wellbeing journal app (App Store id 6753205307) was renamed to "AI Journal: Mood & Voice Diary".
+# Its old pages stay reachable for the older app builds and existing links, as permanent redirects.
+[[redirects]]
+  from = "/auri/privacy"
+  to = "/ai-journal/privacy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/auri/safety"
+  to = "/ai-journal/safety"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stresswatch"
+  to = "/ai-journal"
+  status = 301
+  force = true

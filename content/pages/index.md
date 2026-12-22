@@ -37,12 +37,12 @@ sections:
     appStoreUrl: https://apps.apple.com/us/app/jet-lag-time-zone-shifter/id6670561167?uo=4
     pageUrl: /jet-lag-manager
   - type: AppCard
-    title: Stress Watch - Auri AI Coach
-    description: Track stress with Apple Watch HRV and get an AI coach for calm, focus and sleep.
-    icon: /images/icons/stresswatch.png
+    title: 'AI Journal: Mood & Voice Diary'
+    description: A private journal and AI coach that runs entirely on your iPhone.
+    icon: /images/icons/ai-journal.png
     category: Health & Wellness
-    appStoreUrl: https://apps.apple.com/us/app/stress-watch-auri-ai-coach/id6753205307?uo=4
-    pageUrl: /stresswatch
+    appStoreUrl: https://apps.apple.com/us/app/id6753205307
+    pageUrl: /ai-journal
   - type: AppCard
     title: GlowUp - Fun Photo Effects
     description: Transform your selfies with playful AI photo effects and pro editing tools.

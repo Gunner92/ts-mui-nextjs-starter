@@ -9,8 +9,8 @@ sections:
       This Privacy Policy describes how BG Mobile Dev ("we", "us", or "our")
       collects, uses, and shares information when you use any of our mobile
       applications (collectively, the "Apps"), including but not limited to:
-      Yuko - Food Safety Scan, Jet Lag Time Zone Shifter, Stress Watch - Auri
-      AI Coach, GlowUp - Fun Photo Effects, HearGuard - Decibel Meter, Matcha -
+      Yuko - Food Safety Scan, Jet Lag Time Zone Shifter, AI Journal: Mood &
+      Voice Diary, GlowUp - Fun Photo Effects, HearGuard - Decibel Meter, Matcha -
       Recipes & Brew Timer, Coin Identifier - Rare Value, Stamp Identifier - Value
       Range, Fossil Identifier - Dino Scan, Flower Identifier - Plant ID,
       Bird Identifier, Animal Identifier, Watch ID

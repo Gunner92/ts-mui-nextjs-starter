@@ -15,7 +15,7 @@ export type Props = types.HeroSection & types.StackbitFieldPath;
 const PLATE_ICONS = [
     'rightfood',
     'jet-lag-manager',
-    'stresswatch',
+    'ai-journal',
     'matcha',
     'hearguard',
     'watch-id',
@@ -28,7 +28,7 @@ const PLATE_ICONS = [
 const TICKER = [
     'Yuko',
     'Jet Lag',
-    'Stress Watch',
+    'AI Journal',
     'GlowUp',
     'HearGuard',
     'Matcha',

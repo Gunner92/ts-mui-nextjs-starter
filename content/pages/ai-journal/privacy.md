@@ -1,15 +1,15 @@
 ---
 type: Page
-title: Auri Privacy Policy
+title: AI Journal Privacy Policy
 sections:
   - type: PrivacySection
-    title: Auri Privacy Policy
-    lastUpdated: October 19, 2026
+    title: AI Journal Privacy Policy
+    lastUpdated: December 22, 2026
     content: >
       This policy describes how BG Mobile Dev ("we", "us", or "our") handles
-      information in **Auri: AI Wellbeing Journal** for iPhone and iPad (bundle
-      identifier `com.bguner.Auri`, the "App"), starting with version 2.0. It is
-      specific to Auri and, for this App, it replaces our
+      information in **AI Journal: Mood & Voice Diary** for iPhone and iPad (App
+      Store ID 6753205307, the "App"), starting with version 2.0. It is specific
+      to this App and, for this App, it replaces our
       [general privacy policy](/privacy-policy).
 
 
@@ -17,12 +17,12 @@ sections:
 
 
       - **We do not collect any data from the App.** Nothing you write, say,
-      log or share in Auri is sent to us.
+      log or share in the App is sent to us.
 
       - There is **no account**: no sign-up, no login, no e-mail address, no
       password.
 
-      - Auri's coach runs on **Apple Intelligence on your device**. Your
+      - The App's coach runs on **Apple Intelligence on your device**. Your
       conversations, journal and health data are processed on your iPhone or
       iPad and are not sent to us, to Apple's servers or to any other AI
       provider. Apple's Private Cloud Compute is not used.
@@ -46,9 +46,9 @@ sections:
       the App with Face ID or your passcode in Settings.
 
 
-      Like all apps, Auri's data is included in your device backups if you use
+      Like all apps, the App's data is included in your device backups if you use
       iCloud Backup or back up to a computer; those backups are managed by
-      Apple and by you. Auri itself does not sync your data to iCloud or to any
+      Apple and by you. The App itself does not sync your data to iCloud or to any
       server.
 
 
@@ -75,7 +75,7 @@ sections:
       ## Photos and Journaling Suggestions
 
 
-      Auri uses the system photo picker and the Journaling Suggestions picker.
+      The App uses the system photo picker and the Journaling Suggestions picker.
       The App only receives the specific photos and moments you choose; it
       does not get access to the rest of your library. Chosen photos are stored
       with your journal entry in the App's storage.
@@ -84,13 +84,13 @@ sections:
       ## Apple Health
 
 
-      Connecting Apple Health is optional, and Auri works fully without it.
-      With your permission, Auri **reads** sleep, heart rate variability,
+      Connecting Apple Health is optional, and the App works fully without it.
+      With your permission, the App **reads** sleep, heart rate variability,
       resting heart rate, steps, mindful minutes and State of Mind, to show how
       your body and your mood relate; and it **writes** your check-ins as State
       of Mind and your practices as Mindful Minutes. Health data is used only to
       provide these features on your device. It is never sent to us, never used
-      for advertising or marketing, never sold, and never stored by Auri in
+      for advertising or marketing, never sold, and never stored by the App in
       iCloud. You can change these permissions at any time in the Health app or
       in Settings.
 
@@ -98,7 +98,7 @@ sections:
       ## Notifications
 
 
-      If you turn on reminders, Auri schedules them on your device. No
+      If you turn on reminders, the App schedules them on your device. No
       notification content is sent through a server.
 
 
@@ -110,7 +110,7 @@ sections:
       subscription reports, and sends our server automated subscription status
       notifications (for example, that a subscription renewed or was refunded)
       that contain transaction identifiers but no personal details. If Apple
-      asks us for information about a refund request for Auri, we do not send
+      asks us for information about a refund request for the App, we do not send
       any information about how you use the App.
 
 
@@ -118,7 +118,7 @@ sections:
 
 
       The crisis support screen can open your Phone, Messages or Safari app to
-      contact services such as the 988 Suicide & Crisis Lifeline. Auri does not
+      contact services such as the 988 Suicide & Crisis Lifeline. The App does not
       record that you used them. Links to this policy, Apple's Terms of Use and
       the research sources listed under Sources & methodology open in Safari.
 
@@ -126,7 +126,7 @@ sections:
       ## Safety and crisis protocol
 
 
-      Auri is a wellness and self-reflection app, not a medical device, a
+      AI Journal is a wellness and self-reflection app, not a medical device, a
       therapy service or a crisis service, and its coach is an AI, not a person.
       Every conversation starts by saying so. When something you write (a coach
       message, a journal entry or a check-in note) suggests a risk of self-harm,
@@ -139,7 +139,7 @@ sections:
       and [findahelpline.com](https://findahelpline.com). These resources are
       available in the App at any time without a purchase. Because conversations
       never leave your device, we do not see them. Our full
-      [safety and crisis protocol](/auri/safety) is published separately.
+      [safety and crisis protocol](/ai-journal/safety) is published separately.
 
 
       ## Your rights and choices
@@ -150,14 +150,14 @@ sections:
       Privacy center** lets you export a copy of your check-ins, journal
       entries, conversations, notes and settings (photos stay in the App), or
       delete everything (optionally including the check-ins and mindful minutes
-      Auri saved to Apple Health). Deleting the App also deletes its data from
+      the App saved to Apple Health). Deleting the App also deletes its data from
       the device.
 
 
       ## Children
 
 
-      Auri is intended for adults aged 18 and over and is not directed at
+      AI Journal is intended for adults aged 18 and over and is not directed at
       children.
 
 
