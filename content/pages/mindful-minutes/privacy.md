@@ -4,12 +4,12 @@ title: Mindful Minutes Privacy Policy
 sections:
   - type: PrivacySection
     title: Mindful Minutes Privacy Policy
-    lastUpdated: December 24, 2026
+    lastUpdated: December 26, 2026
     content: >
       This policy describes how BG Mobile Dev ("we", "us", or "our") handles
       information in **Mindful Minutes** (bundle identifier
       `tr.com.burak.tinywins`, the "App"). It is specific to Mindful Minutes, it
-      is effective from December 24, 2026, and, for this App, it replaces our
+      is effective from December 26, 2026, and, for this App, it replaces our
       [general privacy policy](/privacy-policy).
 
 
@@ -24,7 +24,8 @@ sections:
       Authentication**. You can skip that step.
 
       - The App uses **Mixpanel**, an analytics service, which receives a few
-      usage events and a device identifier.
+      usage events with a random identifier. Versions before 1.5.1 also send a
+      device identifier.
 
       - There is no advertising, and we do not use the advertising identifier.
 
@@ -58,23 +59,30 @@ sections:
       ## Analytics
 
 
-      The App sends the following to **Mixpanel**:
+      From version 1.5.1 the App sends the following to **Mixpanel**:
 
 
-      - When the App is opened, when a plan is tapped, and when a purchase
-      succeeds, including the product identifier
+      - When the subscription screen is shown, when the purchase sheet is opened,
+      and when a purchase succeeds, with the place in the App where that happened
+      and the product identifier
 
-      - An identifier for your device provided by Apple to our apps
-      (identifierForVendor) and a random Mixpanel identifier
+      - A random identifier that Mixpanel creates on your device
 
       - Device model, iOS version, screen size, App version, carrier and network
-      type, and an approximate location derived from your network address
+      type
 
 
-      The App also contains Google Firebase components for analytics, crash and
-      performance diagnostics. They may send Google technical information such as
-      an app installation identifier, device model, App version and crash
-      reports.
+      We tell Mixpanel not to derive a location from your network address. Your
+      categories, tasks and points are not sent.
+
+
+      Versions before 1.5.1 also send Mixpanel an event when the App is opened, an
+      identifier for your device provided by Apple to our apps
+      (identifierForVendor), and an approximate location derived from your network
+      address. They also contain Google Firebase components for analytics, crash and
+      performance diagnostics, which may send Google technical information such as
+      an app installation identifier, device model, App version and crash reports.
+      Version 1.5.1 and later do not contain those components.
 
 
       We use this to understand how the App is used and to keep it working. We do
@@ -88,7 +96,9 @@ sections:
 
 
       The App downloads its task list from Google Firebase Remote Config. That
-      request carries an app installation identifier, not your tasks or points.
+      request carries an app installation identifier and technical details such as
+      your App and iOS version, language, country setting and time zone, not your
+      tasks or points.
 
 
       ## Purchases and subscriptions
@@ -96,8 +106,9 @@ sections:
 
       Purchases are processed entirely by **Apple's App Store**. We never see
       or receive your payment card, billing address or Apple Account
-      credentials. To decide whether your subscription is active, the App sends the App Store
-      receipt on your device to Apple for verification.
+      credentials. From version 1.5.1 the App reads whether your subscription is active
+      from the App Store on your device. Earlier versions send the App Store receipt
+      on your device to Apple for verification.
 
 
       Apple may also send us **App Store Server Notifications** about subscription
@@ -116,8 +127,8 @@ sections:
       ## Service providers
 
 
-      - **Google Firebase** provides the task list and diagnostics, and stores
-      accounts created in versions before 1.5.1.
+      - **Google Firebase** provides the task list, and stores accounts created
+      in versions before 1.5.1. In those versions it also provides diagnostics.
 
       - **Mixpanel** provides analytics.
 
@@ -131,7 +142,7 @@ sections:
 
 
       Reminders are scheduled on your device. You can turn them off at any time
-      in iOS Settings.
+      in the App's settings or in iOS Settings.
 
 
       ## Your rights

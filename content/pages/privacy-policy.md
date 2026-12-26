@@ -4,7 +4,7 @@ title: Privacy Policy
 sections:
   - type: PrivacySection
     title: Privacy Policy
-    lastUpdated: August 18, 2026
+    lastUpdated: December 26, 2026
     content: >
       This Privacy Policy describes how BG Mobile Dev ("we", "us", or "our")
       collects, uses, and shares information when you use any of our mobile
@@ -16,8 +16,8 @@ sections:
       Bird Identifier, Animal Identifier, Watch ID
       - AI Watch Scanner, Signature Maker - eSign, Meal Planner - Grocery List,
       Level Tool - Ruler & Measure, Bill Organizer - Expenses, Mindful Minutes,
-      Gratitude Journal, Mywellness - Wellness Living, and Incy - Cosmetic
-      Scanner.
+      Gratitude Journal, Mywellness - Wellness Living, Ring Sizer, and Incy -
+      Cosmetic Scanner.
 
 
       ## Information We Collect
@@ -91,6 +91,23 @@ sections:
       "Automatically Collected Information" and "Third-Party Services"
       practices described in this policy do not apply to Incy, except that
       subscriptions are handled by Apple's App Store as described under
+      "Subscriptions".
+
+
+      ### Ring Sizer (On-Device Only)
+
+      Ring Sizer is an exception to the general statements in this policy:
+
+      - Your measurements, saved sizes, names and settings stay on your
+      device. They are not sent to us or to anyone else.
+
+      - Ring Sizer has no user accounts, no analytics SDK, no advertising
+      and no tracking. It does not use the camera, your photos or your
+      location.
+
+      - The "Automatically Collected Information" and "Third-Party Services"
+      practices described in this policy do not apply to Ring Sizer, except
+      that subscriptions are handled by Apple's App Store as described under
       "Subscriptions".
 
 
